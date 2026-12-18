@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Fraud Detection System</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>💳 AI Fraud Detection System</h1>
+
+    <p class="subtitle">
+        Upload a Credit Card Transaction CSV file to detect fraudulent transactions.
+    </p>
+
+    <form action="/predict" method="POST" enctype="multipart/form-data">
+
+        <div class="upload-box">
+
+            <label>Select CSV File</label>
+
+            <input
+                type="file"
+                name="file"
+                accept=".csv"
+                required>
+
+        </div>
+
+        <button type="submit">
+            Detect Fraud
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
